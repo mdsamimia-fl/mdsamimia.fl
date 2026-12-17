@@ -2,7 +2,7 @@
 <img width="1280" height="720" alt="Jahid is a Bangladeshi freelancer, Full Stack Web App Developer, and Creative Specialist who provides professional digital services globally (2)" src="https://github.com/user-attachments/assets/43af6f13-b198-41f6-bd0c-1e04b2f83e99" />
 <h6 align="center">Professional Web Designer, Developer & WordPress Expert | Helping Businesses and Creators Build Stunning, Functional Websites</h6>
 
-<h1 align="center">Hi there! I'm Sami Welcome to my Github profile 👋</h1>  123456789-123456789-12
+<h1 align="center">Hi there! I'm Sami Welcome to my Github profile 👋</h1>  123456789-123456789-123
 <h3 align="center">Digital Marketer | YouTube SEO Expert | Web Designer | Video Editor | Helping brands grow with SEO, Marketing, Design & AI Solutions...🌍 All-Friendly Solution</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=srmsami-fl&label=Profile%20views&color=0e75b6&style=flat" alt="srmsami-fl" /> </p>
